@@ -8,41 +8,41 @@ TCS,TCS,Large
 BAJFINANCE,Bajaj Finance,Large
 LT,Larsen & Toubro,Large
 LICI,Life Insurance,Mid
-HINDUNILVR,Hind. Unilever,Large
 KOTAKBANK,Kotak Mah. Bank,Large
+HINDUNILVR,Hind. Unilever,Large
 INFY,Infosys,Large
 SUNPHARMA,Sun Pharma.Inds.,Large
-ADANIPORTS,Adani Ports,Large
 MARUTI,Maruti Suzuki,Large
-AXISBANK,Axis Bank,Large
 M&M,M & M,Large
+AXISBANK,Axis Bank,Large
+ADANIPORTS,Adani Ports,Large
 TITAN,Titan Company,Large
-ADANIPOWER,Adani Power,Large
-HCLTECH,HCL Technologies,Large
 ITC,ITC,Large
+HCLTECH,HCL Technologies,Large
+ADANIPOWER,Adani Power,Large
 ULTRACEMCO,UltraTech Cem.,Large
-ADANIENT,Adani Enterp.,Large
 ETERNAL,Eternal,Large
+ADANIENT,Adani Enterp.,Large
 HAL,Hind.Aeronautics,Large
-JSWSTEEL,JSW Steel,Large
 NTPC,NTPC,Large
+JSWSTEEL,JSW Steel,Large
 DIVISLAB,Divi's Lab.,Large
-BEL,Bharat Electron,Large
 BAJAJFINSV,Bajaj Finserv,Large
+BEL,Bharat Electron,Large
 BAJAJ-AUTO,Bajaj Auto,Large
 ONGC,O N G C,Large
-NESTLEIND,Nestle India,Large
 POWERGRID,Power Grid Corpn,Large
+NESTLEIND,Nestle India,Large
 ASIANPAINT,Asian Paints,Large
 COALINDIA,Coal India,Large
 DMART,Avenue Super.,Large
 HINDZINC,Hindustan Zinc,Large
 EICHERMOT,Eicher Motors,Large
-INDIGO,Interglobe Aviat,Large
-ADANIGREEN,Adani Green,Large
 SHRIRAMFIN,Shriram Finance,Large
-TVSMOTOR,TVS Motor Co.,Large
 GRASIM,Grasim Inds,Large
+INDIGO,Interglobe Aviat,Large
+TVSMOTOR,TVS Motor Co.,Large
+ADANIGREEN,Adani Green,Large
 HINDALCO,Hindalco Inds.,Large
 TATASTEEL,Tata Steel,Large
 IOC,I O C L,Large
@@ -51,451 +51,452 @@ TORNTPHARM,Torrent Pharma.,Large
 WIPRO,Wipro,Large
 SBILIFE,SBI Life Insuran,Large
 TECHM,Tech Mahindra,Large
+MOTHERSON,Samvardh. Mothe.,Large
 SOLARINDS,Solar Industries,Large
 TRENT,Trent,Large
-MOTHERSON,Samvardh. Mothe.,Large
 PNB,Punjab Natl.Bank,Large
+BSE,BSE,Large
+UNIONBANK,Union Bank (I),Large
 ADANIENSOL,Adani Energy Sol,Large
 HYUNDAI,Hyundai Motor I,Large
 PIDILITIND,Pidilite Inds.,Large
-UNIONBANK,Union Bank (I),Large
-BSE,BSE,Large
 TMCV,Tata Motors,Large
+BOSCHLTD,Bosch,Large
+ABB,A B B,Large
 CHOLAFIN,Cholaman.Inv.&Fn,Large
 JIOFIN,Jio Financial,Large
-ABB,A B B,Large
-ICICIAMC,ICICI AMC,Mid
 BHEL,B H E L,Mid
-BOSCHLTD,Bosch,Large
 VAML,Vedanta Aluminium Metal,Large
-TATACAP,Tata Capital,Large
 VBL,Varun Beverages,Large
 BANKBARODA,Bank of Baroda,Large
-GROWW,Billionbrains,Mid
+ICICIAMC,ICICI AMC,Mid
+TATACAP,Tata Capital,Large
 POWERINDIA,Hitachi Energy,Large
+GROWW,Billionbrains,Mid
+BAJAJHLDNG,Bajaj Holdings,Large
 LAURUSLABS,Laurus Labs,Mid
 BPCL,B P C L,Large
-APOLLOHOSP,Apollo Hospitals,Large
-BAJAJHLDNG,Bajaj Holdings,Large
-LTM,LTM,Large
 SIEMENS,Siemens,Large
+APOLLOHOSP,Apollo Hospitals,Large
 HDFCLIFE,HDFC Life Insur.,Large
-INDHOTEL,Indian Hotels Co,Mid
 INDIANB,Indian Bank,Mid
-IDEA,Vodafone Idea,Large
+LTM,LTM,Large
+CGPOWER,CG Power & Ind,Large
 LODHA,Lodha Developers,Mid
 LENSKART,Lenskart Solut.,Mid
-CGPOWER,CG Power & Ind,Large
-BRITANNIA,Britannia Inds.,Large
+INDHOTEL,Indian Hotels Co,Mid
+IDEA,Vodafone Idea,Large
 GAIL,GAIL (India),Large
+CANBK,Canara Bank,Large
+MEESHO,Meesho,Mid
+BRITANNIA,Britannia Inds.,Large
 LGEINDIA,LG Electronics,Mid
 MARICO,Marico,Mid
-MEESHO,Meesho,Mid
-CANBK,Canara Bank,Large
 CUMMINSIND,Cummins India,Large
-CIPLA,Cipla,Large
-JINDALSTEL,Jindal Steel,Large
-HDFCAMC,HDFC AMC,Large
-DRREDDY,Dr Reddy's Labs,Large
-ZYDUSLIFE,Zydus Lifesci.,Large
-TATACONSUM,Tata Consumer,Large
-HEROMOTOCO,Hero Motocorp,Mid
-ABCAPITAL,Aditya Birla Cap,Mid
-POLYCAB,Polycab India,Large
-PAYTM,One 97,Mid
-MANKIND,Mankind Pharma,Mid
 ENRIN,Siemens Ener.Ind,Large
+PAYTM,One 97,Mid
+CIPLA,Cipla,Large
+ZYDUSLIFE,Zydus Lifesci.,Large
+JINDALSTEL,Jindal Steel,Large
+ABCAPITAL,Aditya Birla Cap,Mid
+DRREDDY,Dr Reddy's Labs,Large
+HEROMOTOCO,Hero Motocorp,Mid
+POLYCAB,Polycab India,Large
 GVT&D,GE Vernova T&D,Mid
+MANKIND,Mankind Pharma,Mid
+HDFCAMC,HDFC AMC,Large
 PFC,Power Fin.Corpn.,Large
+TATACONSUM,Tata Consumer,Large
+GMRAIRPORT,GMR Airports,Mid
 IRFC,I R F C,Large
 UNITDSPR,United Spirits,Mid
-GMRAIRPORT,GMR Airports,Mid
-PERSISTENT,Persistent Systems,Mid
-MUTHOOTFIN,Muthoot Finance,Large
-MAXHEALTH,Max Healthcare,Large
 AUROPHARMA,Aurobindo Pharma,Mid
-TATAPOWER,Tata Power Co.,Large
-NYKAA,FSN E-Commerce,Mid
-INDUSTOWER,Indus Towers,Mid
+PERSISTENT,Persistent Systems,Mid
 MCX,Multi Comm. Exc.,Mid
-VEDL,Vedanta,Large
+MAXHEALTH,Max Healthcare,Large
+NYKAA,FSN E-Commerce,Mid
+TATAPOWER,Tata Power Co.,Large
+MUTHOOTFIN,Muthoot Finance,Large
+INDUSTOWER,Indus Towers,Mid
 AMBUJACEM,Ambuja Cements,Large
-TMPV,Tata Motors PVeh,Large
-GODREJCP,Godrej Consumer,Large
 LUPIN,Lupin,Mid
-COFORGE,Coforge,Mid
-SHREECEM,Shree Cement,Mid
+TMPV,Tata Motors PVeh,Large
+VEDL,Vedanta,Large
+GODREJCP,Godrej Consumer,Large
 FEDERALBNK,Federal Bank,Mid
+SHREECEM,Shree Cement,Mid
+COFORGE,Coforge,Mid
+BHARATFORG,Bharat Forge,Mid
 ASHOKLEY,Ashok Leyland,Mid
 JSWENERGY,JSW Energy,Mid
-LLOYDSME,Lloyds Metals,Mid
 ICICIGI,ICICI Lombard,Mid
-BHARATFORG,Bharat Forge,Mid
-IDBI,IDBI Bank,Small
-JSWINFRA,JSW Infrast,Mid
-HINDPETRO,H P C L,Mid
+LLOYDSME,Lloyds Metals,Mid
 OFSS,Oracle Fin.Serv.,Mid
-DIXON,Dixon Technolog.,Mid
-GLENMARK,Glenmark Pharma.,Mid
 PHOENIXLTD,Phoenix Mills,Mid
-UNOMINDA,Uno Minda,Mid
-NAUKRI,Info Edg.(India),Mid
-BHARTIHEXA,Bharti Hexacom,Mid
-RECLTD,REC Ltd,Mid
+JSWINFRA,JSW Infrast,Mid
+IDBI,IDBI Bank,Small
+HINDPETRO,H P C L,Mid
 PRESTIGE,Prestige Estates,Mid
-MAZDOCK,Mazagon Dock,Large
+UNOMINDA,Uno Minda,Mid
+RECLTD,REC Ltd,Mid
+DIXON,Dixon Technolog.,Mid
 NHPC,NHPC Ltd,Mid
-SRF,SRF,Mid
 ATHERENERG,Ather Energy,Small
-IDFCFIRSTB,IDFC First Bank,Mid
-INDUSINDBK,IndusInd Bank,Mid
+GLENMARK,Glenmark Pharma.,Mid
+NAUKRI,Info Edg.(India),Mid
+SRF,SRF,Mid
+MAZDOCK,Mazagon Dock,Large
+BHARTIHEXA,Bharti Hexacom,Mid
 AUBANK,AU Small Finance,Mid
-BANKINDIA,Bank of India,Mid
-MOTILALOFS,Motil.Oswal.Fin.,Mid
+IDFCFIRSTB,IDFC First Bank,Mid
 MAHABANK,Bank of Maha,Mid
-DABUR,Dabur India,Mid
-HAVELLS,Havells India,Mid
+BANKINDIA,Bank of India,Mid
+INDUSINDBK,IndusInd Bank,Mid
+MOTILALOFS,Motil.Oswal.Fin.,Mid
 OIL,Oil India,Mid
-NTPCGREEN,NTPC Green Ene.,Mid
-LTF,L&T Finance Ltd,Mid
+DABUR,Dabur India,Mid
 OBEROIRLTY,Oberoi Realty,Mid
-WAAREEENER,Waaree Energies,Mid
-KALYANKJIL,Kalyan Jewellers,Mid
 ICICILIFE,ICICI Life Insurance,Mid
+WAAREEENER,Waaree Energies,Mid
+HAVELLS,Havells India,Mid
+LTF,L&T Finance Ltd,Mid
+NTPCGREEN,NTPC Green Ene.,Mid
+KALYANKJIL,Kalyan Jewellers,Mid
 SAIL,S A I L,Mid
-NAM-INDIA,Nippon Life Ind.,Mid
 BAJAJHFL,Bajaj Housing,Mid
 ASTERDM,Aster DM Quality,Mid
-FORTIS,Fortis Health.,Mid
 RADICO,Radico Khaitan,Mid
 ALKEM,Alkem Lab,Mid
-WELCORP,Welspun Corp,Small
-RBLBANK,RBL Bank,Small
-ATGL,Adani Total Gas,Mid
+NAM-INDIA,Nippon Life Ind.,Mid
+FORTIS,Fortis Health.,Mid
 NMDC,NMDC,Mid
-LINDEINDIA,Linde India,Mid
-APARINDS,Apar Inds.,Mid
-IOB,I O B,Mid
+WELCORP,Welspun Corp,Small
+ATGL,Adani Total Gas,Mid
+RBLBANK,RBL Bank,Small
 JSL,Jindal Stain.,Mid
-BIOCON,Biocon,Mid
 GICRE,General Insuranc,Mid
-GODREJPROP,Godrej Propert.,Mid
+IOB,I O B,Mid
+BIOCON,Biocon,Mid
 TORNTPOWER,Torrent Power,Mid
 COROMANDEL,Coromandel Inter,Mid
 ABBOTINDIA,Abbott India,Mid
-SCHAEFFLER,Schaeffler India,Mid
+LINDEINDIA,Linde India,Mid
+GODREJPROP,Godrej Propert.,Mid
 NATIONALUM,Natl. Aluminium,Mid
-YESBANK,Yes Bank,Mid
-GLAND,Gland Pharma,Small
 ANTHEM,Anthem Bioscienc,Mid
-POLICYBZR,PB Fintech.,Mid
 SONACOMS,Sona BLW Precis.,Small
-BERGEPAINT,Berger Paints,Mid
-MRF,MRF,Mid
-SBICARD,SBI Cards,Mid
-NAVINFLUOR,Navin Fluo.Intl.,Small
-360ONE,360 ONE,Mid
-FLUOROCHEM,Gujarat Fluoroch,Mid
-CPPLUS,Aditya Infotech,Small
+APARINDS,Apar Inds.,Mid
+GLAND,Gland Pharma,Small
+SCHAEFFLER,Schaeffler India,Mid
 CUPID,Cupid,Small
+MRF,MRF,Mid
+YESBANK,Yes Bank,Mid
+BERGEPAINT,Berger Paints,Mid
+360ONE,360 ONE,Mid
+SBICARD,SBI Cards,Mid
+FLUOROCHEM,Gujarat Fluoroch,Mid
+POLICYBZR,PB Fintech.,Mid
+NAVINFLUOR,Navin Fluo.Intl.,Small
+CPPLUS,Aditya Infotech,Small
 FACT,F A C T,Mid
-SWIGGY,Swiggy,Mid
-SUZLON,Suzlon Energy,Mid
-AEGISLOG,Aegis Logistics,Small
-MFSL,Max Financial,Mid
-TATACOMM,Tata Comm,Mid
 PETRONET,Petronet LNG,Mid
+SUZLON,Suzlon Energy,Mid
+TATACOMM,Tata Comm,Mid
 COLPAL,Colgate-Palmoliv,Mid
-UPL,UPL,Mid
-AIIL,Authum Invest,Mid
+SWIGGY,Swiggy,Mid
+MFSL,Max Financial,Mid
+AEGISLOG,Aegis Logistics,Small
 GLAXO,Glaxosmi. Pharma,Mid
-MPHASIS,Mphasis,Mid
+UPL,UPL,Mid
 SUNDARMFIN,Sundaram Finance,Mid
-PIRAMALFIN,Piramal Finance.,Mid
-HDBFS,HDB FINANC SER,Mid
-BALKRISIND,Balkrishna Inds,Mid
-IPCALAB,Ipca Labs.,Mid
-VMM,Vishal Mega Mart,Mid
+AIIL,Authum Invest,Mid
 LTTS,L&T Technology,Mid
-EMCURE,Emcure Pharma,Small
-POONAWALLA,Poonawalla Fin,Small
-PATANJALI,Patanjali Foods,Mid
+VMM,Vishal Mega Mart,Mid
+BALKRISIND,Balkrishna Inds,Mid
+MPHASIS,Mphasis,Mid
 TIINDIA,Tube Investments,Mid
+HDBFS,HDB FINANC SER,Mid
+PIRAMALFIN,Piramal Finance.,Mid
+APLAPOLLO,APL Apollo Tubes,Mid
+IPCALAB,Ipca Labs.,Mid
+POONAWALLA,Poonawalla Fin,Small
+EMCURE,Emcure Pharma,Small
+PATANJALI,Patanjali Foods,Mid
+SUPREMEIND,Supreme Inds.,Mid
 JKCEMENT,J K Cements,Mid
 AJANTPHARM,Ajanta Pharma,Mid
-APLAPOLLO,APL Apollo Tubes,Mid
 KPRMILL,K P R Mill Ltd,Mid
-SUPREMEIND,Supreme Inds.,Mid
-HINDCOPPER,Hindustan Copper,Mid
-PTCIL,PTC Industries,Small
-EMBASSY,Embassy Off.REIT,Mid
-NH,Narayana Hrudaya,Mid
-ANANDRATHI,Anand Rathi Wea.,Small
-RVNL,Rail Vikas,Mid
-MEDANTA,Global Health,Mid
 BDL,Bharat Dynamics,Mid
-M&MFIN,M & M Fin. Serv.,Mid
-VOLTAS,Voltas,Mid
 ITCHOTELS,ITC Hotels,Mid
-SAILIFE,Sai Life,Small
+NH,Narayana Hrudaya,Mid
+HINDCOPPER,Hindustan Copper,Mid
+ANANDRATHI,Anand Rathi Wea.,Small
+PTCIL,PTC Industries,Small
 PWL,Physicswallah,Small
+M&MFIN,M & M Fin. Serv.,Mid
+EMBASSY,Embassy Off.REIT,Mid
+RVNL,Rail Vikas,Mid
+SAILIFE,Sai Life,Small
+MEDANTA,Global Health,Mid
+VOLTAS,Voltas,Mid
 PREMIERENE,Premier Energies,Mid
-IRCTC,I R C T C,Mid
 WOCKPHARMA,Wockhardt,Small
 SHYAMMETL,Shyam Metalics,Small
 ENDURANCE,Endurance Tech.,Mid
-KEI,KEI Industries,Mid
-KARURVYSYA,Karur Vysya Bank,Small
-BAGMANE,Bagmane Prime REIT,Small
-BLUESTARCO,Blue Star,Mid
+IRCTC,I R C T C,Mid
 GODREJIND,Godrej Industrie,Mid
+BLUESTARCO,Blue Star,Mid
+KEI,KEI Industries,Mid
 IREDA,Indian Renewable,Mid
-PAGEIND,Page Industries,Mid
+BAGMANE,Bagmane Prime REIT,Small
 ANGELONE,Angel One,Small
 DELHIVERY,Delhivery,Small
-EXIDEIND,Exide Inds.,Mid
 ASTRAL,Astral,Mid
-NUVAMA,Nuvama Wealth,Small
+PAGEIND,Page Industries,Mid
 UBL,United Breweries,Mid
+KARURVYSYA,Karur Vysya Bank,Small
 STARHEALTH,Star Health Insu,Small
-ACUTAAS,Acutaas Chemical,Small
 LALPATHLAB,Dr Lal Pathlabs,Small
-KIMS,Krishna Institu.,Small
-NLCINDIA,NLC India,Mid
-LICHSGFIN,LIC Housing Fin.,Mid
-THERMAX,Thermax,Mid
-CONCOR,Container Corpn.,Mid
+NUVAMA,Nuvama Wealth,Small
+ACUTAAS,Acutaas Chemical,Small
+EXIDEIND,Exide Inds.,Mid
 STLTECH,Sterlite Tech.,Small
-AIAENG,AIA Engineering,Mid
-AEGISVOPAK,Aegis Vopak Term,Small
-CRAFTSMAN,Craftsman Auto,Small
-HUDCO,H U D C O,Mid
-RUBICON,Rubicon Research,Small
+LICHSGFIN,LIC Housing Fin.,Mid
+KIMS,Krishna Institu.,Small
+THERMAX,Thermax,Mid
+NLCINDIA,NLC India,Mid
+CONCOR,Container Corpn.,Mid
+URBANCO,Urban Company,Small
 PPLPHARMA,Piramal Pharma,Small
-HEXT,Hexaware Tech.,Mid
-UCOBANK,UCO Bank,Small
+CRAFTSMAN,Craftsman Auto,Small
+AEGISVOPAK,Aegis Vopak Term,Small
+HUDCO,H U D C O,Mid
+SYRMA,Syrma SGS Tech.,Small
+AIAENG,AIA Engineering,Mid
 CDSL,C D S L,Small
-PNBHOUSING,PNB Housing,Small
+RUBICON,Rubicon Research,Small
+UCOBANK,UCO Bank,Small
 ACMESOLAR,ACME Solar Hold.,Small
 CENTRALBK,Central Bank,Small
-URBANCO,Urban Company,Small
-GABRIEL,Gabriel India,Small
-COCHINSHIP,Cochin Shipyard,Mid
 SANSERA,Sansera Enginee.,Small
+PNBHOUSING,PNB Housing,Small
 ASAHIINDIA,Asahi India Glas,Small
-TATAINVEST,Tata Inv.Corpn.,Mid
-MRPL,M R P L,Small
-SYRMA,Syrma SGS Tech.,Small
-ESCORTS,Escorts Kubota,Mid
-CRISIL,CRISIL,Mid
-TATATECH,Tata Technolog.,Small
-ABSLAMC,Aditya AMC,Small
 GODFRYPHLP,Godfrey Phillips,Mid
+TATAINVEST,Tata Inv.Corpn.,Mid
+COCHINSHIP,Cochin Shipyard,Mid
+HEXT,Hexaware Tech.,Mid
+ESCORTS,Escorts Kubota,Mid
+GABRIEL,Gabriel India,Small
+MRPL,M R P L,Small
+TATATECH,Tata Technolog.,Small
+CRISIL,CRISIL,Mid
 JUBLFOOD,Jubilant Food.,Mid
 DALBHARAT,Dalmia BharatLtd,Mid
 MSUMI,Motherson Wiring,Small
+FORCEMOT,Force Motors,Small
+ABSLAMC,Aditya AMC,Small
+HFCL,HFCL,Small
+IKS,Inventurus Knowl,Small
 HSCL,Himadri Special,Small
 NEULANDLAB,Neuland Labs.,Small
-IKS,Inventurus Knowl,Small
-APOLLOTYRE,Apollo Tyres,Small
-WELSPUNLIV,Welspun Living,Small
 BANDHANBNK,Bandhan Bank,Small
-FORCEMOT,Force Motors,Small
+WELSPUNLIV,Welspun Living,Small
+APOLLOTYRE,Apollo Tyres,Small
 BIRET,Brookfield India,Small
-HFCL,HFCL,Small
-REDINGTON,Redington,Small
-MANAPPURAM,Manappuram Fin.,Small
-CEMPRO,Cemindia Project,Small
-HONAUT,Honeywell Auto,Small
-KIRLOSENG,Kirloskar Oil,Small
 CHOLAHLDNG,Chola Financial,Small
-IIFL,IIFL Finance,Small
-SUNTV,Sun TV Network,Small
-ZFCVINDIA,ZF Commercial,Small
-ITI,ITI,Small
+HONAUT,Honeywell Auto,Small
 SCHNEIDER,Schneider Elect.,Small
+ZFCVINDIA,ZF Commercial,Small
+REDINGTON,Redington,Small
+SUNTV,Sun TV Network,Small
 NETWEB,Netweb Technol.,Small
+KIRLOSENG,Kirloskar Oil,Small
 GRSE,Garden Reach Sh.,Small
-NIACL,New India Assura,Small
-PIIND,P I Industries,Mid
-DATAPATTNS,Data Pattern,Small
-TATAELXSI,Tata Elxsi,Small
 JYOTICNC,Jyoti CNC Auto.,Small
+MANAPPURAM,Manappuram Fin.,Small
+PIIND,P I Industries,Mid
+IIFL,IIFL Finance,Small
+ITI,ITI,Small
+NIACL,New India Assura,Small
+CEMPRO,Cemindia Project,Small
+TATAELXSI,Tata Elxsi,Small
+ABDL,Allied Blenders,Small
+DATAPATTNS,Data Pattern,Small
 AMBER,Amber Enterp.,Small
+BELRISE,Belrise Industri,Small
+AETHER,Aether Industri.,Small
 AFFLE,Affle 3i,Small
 GILLETTE,Gillette India,Small
 ACC,ACC,Small
-ABDL,Allied Blenders,Small
-AETHER,Aether Industri.,Small
-BELRISE,Belrise Industri,Small
 TIMKEN,Timken India,Small
-CUB,City Union Bank,Small
 KPIL,Kalpataru Proj.,Small
-GRANULES,Granules India,Small
+CUB,City Union Bank,Small
 GESHIP,GE Shipping Co,Small
 AWL,AWL Agri Busine.,Small
+GRANULES,Granules India,Small
+EIHOTEL,EIH,Small
 CGCL,Capri Global,Small
 SAGILITY,Sagility,Small
 SJVN,SJVN,Small
-EIHOTEL,EIH,Small
-HBLENGINE,HBL Engineering,Small
+TDPOWERSYS,TD Power Systems,Small
 DEEPAKNTR,Deepak Nitrite,Small
 IRB,IRB Infra.Devl.,Small
-RRKABEL,R R Kabel,Small
 IGL,Indraprastha Gas,Small
 NBCC,NBCC,Small
+HBLENGINE,HBL Engineering,Small
 BRIGADE,Brigade Enterpr.,Small
+IGIL,International Gemological Instit,Small
+RRKABEL,R R Kabel,Small
+INOXINDIA,Inox India,Small
+BEML,BEML Ltd,Small
+CARBORUNIV,Carborundum Uni.,Small
+SHRIPISTON,SPR Auto Technologies,Small
 CHENNPETRO,C P C L,Small
 FSL,Firstsour.Solu.,Small
-TDPOWERSYS,TD Power Systems,Small
-BEML,BEML Ltd,Small
 RAMCOCEM,The Ramco Cement,Small
-INOXINDIA,Inox India,Small
-CARBORUNIV,Carborundum Uni.,Small
-COHANCE,Cohance Life,Small
 PINELABS,Pine Labs,Small
 KAJARIACER,Kajaria Ceramics,Small
-SHRIPISTON,SPR Auto Technologies,Small
-CASTROLIND,Castrol India,Small
 EMMVEE,Emmvee Photovol.,Small
-IGIL,International Gemological Instit,Small
-AADHARHFC,Aadhar Hsg. Fin.,Small
-PFOCUS,Prime Focus,Small
-CAMS,Cams Services,Small
-J&KBANK,J & K Bank,Small
-KAYNES,Kaynes Tech,Small
+COHANCE,Cohance Life,Small
 DEEPAKFERT,Deepak Fertilis.,Small
+AADHARHFC,Aadhar Hsg. Fin.,Small
+CASTROLIND,Castrol India,Small
 TENNIND,Tenneco Clean,Small
 FINCABLES,Finolex Cables,Small
+KAYNES,Kaynes Tech,Small
 EMAMILTD,Emami,Small
+CAMS,Cams Services,Small
 SYNGENE,Syngene Intl.,Small
 MTARTECH,MTAR Technologie,Small
-ELGIEQUIP,Elgi Equipments,Small
-ONESOURCE,OneSource Speci.,Small
+JSWCEMENT,JSW Cement,Small
 MINDACORP,Minda Corp,Small
+ELGIEQUIP,Elgi Equipments,Small
+PFOCUS,Prime Focus,Small
+ONESOURCE,OneSource Speci.,Small
+HONASA,Honasa Consumer,Small
 CHOICEIN,Choice Intl.,Small
+J&KBANK,J & K Bank,Small
+TATACHEM,Tata Chemicals,Small
 KFINTECH,KFin Technolog.,Small
 ENGINERSIN,Engineers India,Small
-JSWCEMENT,JSW Cement,Small
 CESC,CESC,Small
-TATACHEM,Tata Chemicals,Small
-HONASA,Honasa Consumer,Small
 SUMICHEM,Sumitomo Chemi.,Small
+TBOTEK,TBO Tek,Small
 SARDAEN,Sarda Energy,Small
+ZENTEC,Zen Technologies,Small
+PGEL,PG Electroplast,Small
+VIJAYA,Vijaya Diagnost.,Small
 PVRINOX,PVR Inox,Small
 POLYMED,Poly Medicure,Small
-PGEL,PG Electroplast,Small
-ZENTEC,Zen Technologies,Small
 ANANTRAJ,Anant Raj,Small
-CREDITACC,CreditAcc. Gram.,Small
-TBOTEK,TBO Tek,Small
-OLAELEC,Ola Electric,Small
-VIJAYA,Vijaya Diagnost.,Small
-AARTIIND,Aarti Industries,Small
 ACE,Action Const.Eq.,Small
-IFCI,IFCI,Small
-NATCOPHARM,Natco Pharma,Small
-CAPLIPOINT,Caplin Point Lab,Small
-AZAD,Azad Engineering,Small
 DEVYANI,Devyani Intl.,Small
+OLAELEC,Ola Electric,Small
+AARTIIND,Aarti Industries,Small
+NATCOPHARM,Natco Pharma,Small
 GRAPHITE,Graphite India,Small
+CREDITACC,CreditAcc. Gram.,Small
+AZAD,Azad Engineering,Small
 BBOX,Black Box,Small
+IFCI,IFCI,Small
+CAPLIPOINT,Caplin Point Lab,Small
+ANURAS,Anupam Rasayan,Small
+CLEANMAX,Clean Max Enviro,Small
 JINDALSAW,Jindal Saw,Small
-NAVA,Nava,Small
 VTL,Vardhman Textile,Small
 SAMMAANCAP,Sammaan Capital,Small
-ATUL,Atul,Small
-ANURAS,Anupam Rasayan,Small
-CHAMBLFERT,Chambal Fert.,Small
-GMDCLTD,G M D C,Small
-CLEANMAX,Clean Max Enviro,Small
-PARADEEP,Paradeep Phosph.,Small
-LTFOODS,L T Foods,Small
-ECLERX,eClerx Services,Small
-RKFORGE,Ramkrishna Forg.,Small
-BHARATCOAL,Bharat Coking,Small
-TRITURBINE,Triveni Turbine,Small
-CEATLTD,CEAT,Small
-ZYDUSWELL,Zydus Wellness,Small
-PRIVISCL,Privi Speci.,Small
-BALRAMCHIN,Balrampur Chini,Small
-KPITTECH,KPIT Technologi.,Small
-GPIL,Godawari Power,Small
-ABREL,A B Real Estate,Small
-USHAMART,Usha Martin,Small
+NAVA,Nava,Small
 CIEINDIA,CIE Automotive,Small
-FRACTAL,Fractal Analyt.,Small
-DOMS,DOMS Industries,Small
+ATUL,Atul,Small
+GMDCLTD,G M D C,Small
+CHAMBLFERT,Chambal Fert.,Small
+KPITTECH,KPIT Technologi.,Small
+TRITURBINE,Triveni Turbine,Small
+RKFORGE,Ramkrishna Forg.,Small
 SOBHA,Sobha,Small
+BHARATCOAL,Bharat Coking,Small
+PRIVISCL,Privi Speci.,Small
+ABREL,A B Real Estate,Small
+PARADEEP,Paradeep Phosph.,Small
+ZYDUSWELL,Zydus Wellness,Small
+CEATLTD,CEAT,Small
+FRACTAL,Fractal Analyt.,Small
+LTFOODS,L T Foods,Small
+BALRAMCHIN,Balrampur Chini,Small
+ECLERX,eClerx Services,Small
+DOMS,DOMS Industries,Small
+GPIL,Godawari Power,Small
+USHAMART,Usha Martin,Small
 CROMPTON,Crompton Gr. Con,Small
+CYIENT,Cyient,Small
+CMPDI,Central Mine Pla,Small
 ARE&M,Amara Raja Ener.,Small
 VEDPOWER,Vedanta Power,Small
-CMPDI,Central Mine Pla,Small
+NUVOCO,Nuvoco Vistas,Small
 GALLANTT,Gallantt Ispat L,Small
 RAINBOW,Rainbow Child.,Small
-CYIENT,Cyient,Small
-NUVOCO,Nuvoco Vistas,Small
+CANHLIFE,Canara HSBC,Small
 CARTRADE,Cartrade Tech,Small
 KIRLOSBROS,Kirl. Brothers,Small
 CCL,CCL Products,Small
-THANGAMAYL,Thangamayil Jew.,Small
-ZENSARTECH,Zensar Tech.,Small
-CANHLIFE,Canara HSBC,Small
 TRIDENT,Trident,Small
-SIGNATURE,SignatureGlobal,Small
-SCI,S C I,Small
-EIDPARRY,EID Parry,Small
-FIVESTAR,Five-Star Bus.Fi,Small
-VOGL,Vedanta Oil and Gas,Small
-CONCORDBIO,Concord Biotech,Small
 TEGA,Tega Inds.,Small
+SIGNATURE,SignatureGlobal,Small
+ZENSARTECH,Zensar Tech.,Small
+EIDPARRY,EID Parry,Small
+THANGAMAYL,Thangamayil Jew.,Small
+FIVESTAR,Five-Star Bus.Fi,Small
+SCI,S C I,Small
+CONCORDBIO,Concord Biotech,Small
+VOGL,Vedanta Oil and Gas,Small
 NSLNISP,NMDC Steel,Small
 KSB,KSB,Small
 JBMA,JBM Auto,Small
-UTIAMC,UTI AMC,Small
 GRAVITA,Gravita India,Small
-JMFINANCIL,JM Financial,Small
-MGL,Mahanagar Gas,Small
-CANFINHOME,Can Fin Homes,Small
+UTIAMC,UTI AMC,Small
 JKTYRE,JK Tyre & Indust,Small
+MGL,Mahanagar Gas,Small
+JMFINANCIL,JM Financial,Small
+TECHNOE,Techno Elec.Engg,Small
+CANFINHOME,Can Fin Homes,Small
+HEGRAPHITE,HEG,Small
 HOMEFIRST,Home First Finan,Small
 IRCON,Ircon Intl.,Small
-TECHNOE,Techno Elec.Engg,Small
-PCBL,PCBL Chemical,Small
-TITAGARH,Titagarh Rail,Small
 WHIRLPOOL,Whirlpool India,Small
+PCBL,PCBL Chemical,Small
 ELECON,Elecon Engg.Co,Small
-IEX,Indian Energy Ex,Small
+TITAGARH,Titagarh Rail,Small
 LEMONTREE,Lemon Tree Hotel,Small
 INDIACEM,India Cements,Small
-AVANTIFEED,Avanti Feeds,Small
+IEX,Indian Energy Ex,Small
 JAINREC,Jain Resource,Small
-JWL,Jupiter Wagons,Small
+AVANTIFEED,Avanti Feeds,Small
 VISL,Vedanta Iron & Steel,Small
-HEGAM,HEG Advanced Materials,Small
-APTUS,Aptus Value Hou.,Small
-INDIAMART,Indiamart Inter.,Small
 INOXWIND,Inox Wind,Small
-RITES,Rites,Small
+INDIAMART,Indiamart Inter.,Small
+APTUS,Aptus Value Hou.,Small
 JUBLINGREA,Jubilant Ingrev.,Small
-JPPOWER,JP Power Ven.,Small
+HEGAM,HEG Advanced Materials,Small
+JWL,Jupiter Wagons,Small
 BLS,BLS Internat.,Small
-AAVAS,AAVAS Financiers,Small
 TARIL,T R I L,Small
+JPPOWER,JP Power Ven.,Small
+RITES,Rites,Small
+FIRSTCRY,Brainbees Solut.,Small
+AAVAS,AAVAS Financiers,Small
 BSOFT,Birlasoft Ltd,Small
 OLECTRA,Olectra Greentec,Small
-FIRSTCRY,Brainbees Solut.,Small
-INTELLECT,Intellect Design,Small
 NCC,NCC,Small
-AFCONS,Afcons Infrastr.,Small
 BATAINDIA,Bata India,Small
+INTELLECT,Intellect Design,Small
+AFCONS,Afcons Infrastr.,Small
 RAILTEL,Railtel Corpn.,Small
 KEC,KEC International,Small
 MMTC,MMTC,Small
-CLEAN,Clean Science,Small
-TEJASNET,Tejas Networks,Small
-SWANCORP,Swan Corp,Small
 RHIM,RHI Magnesita,Small
+SWANCORP,Swan Corp,Small
+TEJASNET,Tejas Networks,Small
+CLEAN,Clean Science,Small
 RPOWER,Reliance Power,Small
-TTML,Tata Tele. Mah.,Small
 ZEEL,Zee Entertainmen,Small
+TTML,Tata Tele. Mah.,Small
