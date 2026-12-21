@@ -1,8 +1,11 @@
 name: EOD scan
 
 on:
-  schedule:
-    - cron: "30 11 * * 1-5"     # 5:00 PM IST, Monday to Friday (GitHub may start it a little late)
+  schedule:                      # GitHub often starts scheduled jobs hours late or skips them,
+    - cron: "40 11 * * 1-5"     # so there are four tries each weekday evening (IST 5:10 PM,
+    - cron: "40 13 * * 1-5"     # 7:10 PM, 9:10 PM and 12:10 AM). A try stops at once when
+    - cron: "40 15 * * 1-5"     # today's results are already published.
+    - cron: "40 18 * * 1-5"
   workflow_dispatch:             # "Run workflow" button for a manual run
 
 permissions:
@@ -18,15 +21,36 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+      - name: Already done today?
+        id: check
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime as dt, os
+          now = dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)
+          try:
+              d = json.load(open("docs/data/latest.json"))
+              gen = dt.datetime.strptime(d.get("generated", "")[:16], "%Y-%m-%d %H:%M")
+              asof = d.get("asof", "")
+          except Exception:
+              gen, asof = dt.datetime(2000, 1, 1), ""
+          skip = os.environ.get("GITHUB_EVENT_NAME") == "schedule" and (
+              asof == now.date().isoformat() or (now - gen) < dt.timedelta(hours=3, minutes=30))
+          print(f"skip={'true' if skip else 'false'}")
+          PY
+          cat "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.11"
           cache: pip
       - name: Install libraries
+        if: steps.check.outputs.skip != 'true'
         run: pip install -r requirements.txt
       - name: Run the scanners
+        if: steps.check.outputs.skip != 'true'
         run: python app_scan.py --max-transcripts 250
       - name: Publish today's results
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "eod-scan-bot"
           git config user.email "eod-scan-bot@users.noreply.github.com"
