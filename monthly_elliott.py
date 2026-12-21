@@ -100,8 +100,10 @@ def scan(d: pd.DataFrame, month_complete: bool) -> dict | None:
     status = (f"Wave 3 breaking out ({f(w['b'])}, month not closed)" if w["live"] else
               f"Wave 3 confirmed {f(w['b'])} · {phase}")
     facts = [
-        ["Wave 1", f"{f(w['i0'])} ₹{w['p0']:,.1f} → {f(w['i1'])} ₹{w['p1']:,.1f} ({(w['p1'] / w['p0'] - 1) * 100:+.0f}%)"],
-        ["Wave 2", f"low ₹{w['p2']:,.1f} in {f(w['i2'])} · retraced {w['ret'] * 100:.0f}% of wave 1"],
+        ["Wave 1", f"{f(w['i0'])} ₹{w['p0']:,.1f} → {f(w['i1'])} ₹{w['p1']:,.1f} ({(w['p1'] / w['p0'] - 1) * 100:+.0f}%, {w['i1'] - w['i0']} months)"],
+        ["Wave 2", f"low ₹{w['p2']:,.1f} in {f(w['i2'])} · retraced {w['ret'] * 100:.0f}% of wave 1 · {w['b'] - w['i1']} months"],
+        ["Degree", "large (multi-year wave 1 - targets are far)" if w["i1"] - w["i0"] >= 30 else
+                   "intermediate" if w["i1"] - w["i0"] >= 12 else "short (wave 1 under a year)"],
         ["Confirmation", f"monthly close above ₹{w['p1']:,.1f} in {f(w['b'])}" + (" (month not closed yet)" if w["live"] else "")],
         ["Wave 3 so far", f"{ext:.2f}x wave 1 (high ₹{w['peak']:,.1f}, {f(w['peak_i'])}) · now {(px / w['peak'] - 1) * 100:+.1f}% from it"],
         ["Volume", f"wave 3 months {vr:.1f}x wave 1 months" if np.isfinite(vr) else ""],
