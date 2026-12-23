@@ -33,8 +33,13 @@ jobs:
               asof = d.get("asof", "")
           except Exception:
               gen, asof = dt.datetime(2000, 1, 1), ""
+          # the trading day whose results should be out by now: today after 4 PM IST, else the
+          # previous weekday (a run after midnight still belongs to the evening before)
+          day = now.date() if now.hour >= 16 else now.date() - dt.timedelta(days=1)
+          while day.weekday() >= 5:
+              day -= dt.timedelta(days=1)
           skip = os.environ.get("GITHUB_EVENT_NAME") == "schedule" and (
-              asof == now.date().isoformat() or (now - gen) < dt.timedelta(hours=3, minutes=30))
+              asof >= day.isoformat() or (now - gen) < dt.timedelta(hours=2))
           print(f"skip={'true' if skip else 'false'}")
           PY
           cat "$GITHUB_OUTPUT"
@@ -52,6 +57,15 @@ jobs:
       - name: Publish today's results
         if: steps.check.outputs.skip != 'true'
         run: |
+          # never replace newer published data with older data (Yahoo sometimes drops the latest day)
+          OLD=$(git show HEAD:docs/data/latest.json | python3 -c "import json,sys;print(json.load(sys.stdin).get('asof',''))")
+          NEW=$(python3 -c "import json;print(json.load(open('docs/data/latest.json')).get('asof',''))")
+          echo "published: $OLD  this run: $NEW"
+          if [[ "$NEW" < "$OLD" ]]; then
+            echo "This run has older prices than what is published - keeping the published data."
+            git checkout -- . && git clean -fdq docs/data
+            exit 0
+          fi
           git config user.name "eod-scan-bot"
           git config user.email "eod-scan-bot@users.noreply.github.com"
           git add docs/data cache/app_screener.json cache/transcript_points.json caps_fallback.csv
