@@ -50,6 +50,7 @@ import ath_dma as ad
 import rsi_scanner as rsi
 import etf_rsi
 import monthly_elliott as mew
+import nse_bhav as nb
 
 HERE = Path(__file__).resolve().parent
 DOCS = HERE / "docs" / "data"
@@ -429,6 +430,16 @@ def main(argv=None):
     prices = es.download_prices(uni["symbol"].tolist(), 7)
     if not prices:
         sys.exit("No prices downloaded - Yahoo Finance not reachable.")
+    try:                                   # Yahoo is sometimes late: fill missing days from NSE's bhavcopy
+        nb.patch(prices, log)
+        _yf_download = sr.download
+        def _patched_download(tickers, years=12):
+            got = _yf_download(tickers, years)
+            nb.patch(got, log, suffix=".NS")
+            return got
+        sr.download = _patched_download
+    except Exception as e:
+        log(f"NSE bhavcopy fill skipped: {e}")
     asof = max(d.index[-1] for d in prices.values()).date()
     log(f"Prices up to {asof} for {len(prices)} stocks")
 
